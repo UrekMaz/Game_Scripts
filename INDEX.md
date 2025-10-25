@@ -103,3 +103,6 @@ By now we have 2 numbers (variables), you and computer
 
 ### 🎯 [Rock–Paper–Scissors](python/rock_paper_scissors/)
 - Language: Python
+
+### 🎯 [Dots_and_Boxes](./Python/Dots_and_Boxes/)
+- Language: Python
